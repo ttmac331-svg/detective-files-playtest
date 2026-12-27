@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>After First Light | Cinematic Edition</title>
+<title>After First Light | Survivor Stories</title>
 <style>
 :root{color-scheme:dark;--ink:#e9e5d9;--muted:#a6b0ab;--line:#45514e;--accent:#c3db8a}
 *{box-sizing:border-box}body{margin:0;background:#101817;color:var(--ink);font:17px/1.6 system-ui,sans-serif;background-image:radial-gradient(circle at 80% 0%,#2d4037,transparent 45%)}
@@ -79,14 +79,20 @@ article{min-width:0;padding:0;border-color:#3c4c42;border-radius:10px;overflow:h
 @media (max-width:540px){main{padding:14px 10px 35px}.top{padding-bottom:12px}.top .eyebrow{font-size:.56rem;letter-spacing:.13em}.sub{font-size:.8rem}.reset{padding:7px 10px;font-size:.72rem}.campaign-strip{margin:12px 0;gap:1px}.chapter-slot{gap:5px;padding:10px 7px}.chapter-slot .number{font-size:20px}.chapter-slot strong{font-size:.68rem}.chapter-slot small{font-size:.53rem}.panel-head{font-size:.62rem;margin-bottom:7px}.stats{gap:4px;margin-bottom:8px}.stat{padding:6px;min-height:62px}.stat small{font-size:.62rem}.stat b{font-size:.9rem}.scene-hero{height:190px}.scene-still{width:max(130%,428px);left:50%;transform:translate(-50%,-50%)}.hero-copy{padding:15px 15px 14px}.scene-hero .scene-mark{font-size:.6rem;letter-spacing:.07em}.scene-hero h2{font-size:2rem}.story-content{padding:18px 14px 22px}.story{font-size:1rem;line-height:1.6}.choice{padding:12px 11px 11px 42px}.choice::before{left:9px;top:14px;width:24px;height:24px}.choice strong{font-size:.95rem}.choice .effects{gap:4px}.tag{padding:2px 5px;font-size:.64rem!important}.origin-note{font-size:.73rem}.footer{font-size:.68rem}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
+
+.survival-panel{position:static}.relationship-panel{margin:16px 0 0;padding-top:11px;border-top:1px solid #34443d}.rel-empty{color:#9bac9d;font-size:.78rem;line-height:1.35;margin:5px 0}.person-card{border:1px solid #3b4d41;background:#1a2720;border-radius:7px;padding:10px;margin:0 0 8px;min-width:0}.person-top{display:flex;align-items:center;justify-content:space-between;gap:5px}.person-top strong{color:#e5e9db;font-size:1rem}.person-top span{font-size:.66rem;font-weight:650;color:#c7dfa5}.rel-low .person-top span{color:#f1bd9c}.person-role{font-size:.66rem;color:#a3b0a3;line-height:1.35;margin-top:2px}.bond-meter{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:8px 0}.bond-meter i{height:5px;background:#34483a;border-radius:3px}.bond-meter i.lit{background:#c3dca2}.rel-low .bond-meter i.lit{background:#ebb38e}.person-need{color:#e0e3d4;font-size:.76rem;line-height:1.38;margin:7px 0}.person-dialogue{font-size:.74rem;font-style:italic;color:#b9c9b5;line-height:1.4}.person-history{margin:8px 0 0;font-size:.69rem;color:#aebdb1}.person-history summary{cursor:pointer;color:#c5d5b6}.person-history ul{padding-left:17px;margin:4px 0}.person-history li{margin:3px 0}.person-history p{margin:5px 0 0}
+@media(max-width:850px){.relationship-panel{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:7px}.relationship-panel .panel-head,.relationship-panel .rel-empty{grid-column:1/-1;margin:0}.person-card{margin:0}}
+.inventory-panel{margin-top:15px;padding-top:11px;border-top:1px solid #34443d}.inventory-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.inventory-slot{background:#1b2921;border:1px solid #3c4e41;border-radius:5px;padding:6px;min-width:0}.inventory-slot small{display:block;font-size:.64rem;color:#afbdad}.inventory-slot strong{display:block;font-size:.95rem;color:#d5e9bb}.inventory-note{font-size:.68rem;color:#aebdb1;line-height:1.35;margin:6px 0}.world-map-panel{margin:14px 0 0;padding:9px;border:1px solid #3b4d41;border-radius:6px;background:#16211a}.world-map-panel summary{cursor:pointer;font-weight:650;font-size:.8rem;color:#c4d8ad}.world-map-panel .panel-head{margin:9px 0}.world-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.map-node{min-width:0;padding:7px;border:1px solid #34483b;background:#18231c;border-radius:5px;color:#a6b3a6}.map-node strong,.map-node small{display:block;font-size:.67rem;line-height:1.35}.map-node small{font-size:.6rem;color:#8fa798}.map-node.visited{border-color:#748b64;color:#d0ddb9}.map-node.current{border-color:#d5dfa9;background:#304032;color:#eaf1d5}.map-node.destination{background:#263c2c;border-color:#8eab77;color:#e0ecd4;cursor:pointer}.map-node.destination:hover{background:#3a513a}.map-caption{font-size:.67rem;color:#a5b4a4;margin:7px 0 0}.campaign-strip{grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:540px){.campaign-strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.campaign-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}.campaign-card{padding:0;overflow:hidden;border:1px solid #485e4e;border-radius:8px;background:#1b2b22;display:flex;flex-direction:column;align-items:stretch;min-width:0}.campaign-card:hover{border-color:#d0dfaa;transform:translateY(-2px)}.campaign-art{height:125px;position:relative;isolation:isolate;overflow:hidden}.campaign-art .scene-still{width:max(100%,281px);left:50%;transform:translate(-50%,-50%)}.campaign-card-copy{padding:14px}.campaign-card-copy strong{font:700 1.35rem Georgia,serif}.campaign-card-copy small{font-size:.73rem;color:#d2e5ad;display:block;margin-top:9px}.campaign-select .story{max-width:100%}.game-layout:has(.campaign-select){grid-template-columns:1fr}.game-layout:has(.campaign-select) .survival-panel{display:none}.ending-gallery{border-top:1px solid #415346;margin:20px 0 0;padding-top:15px}.ending-gallery p{font-size:.85rem;color:#b6c6b5}.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px}.gallery-card{border:1px solid #46584b;background:#1b2922;border-radius:6px;padding:10px}.gallery-card small{display:block;color:#a8bbaa;font-size:.7rem}.gallery-card strong{color:#e0e8cb}.gallery-empty{font-size:.8rem;color:#a9b8aa;background:#142019;padding:10px;border-radius:4px}
+@media(max-width:680px){.campaign-grid{grid-template-columns:1fr;gap:9px}.campaign-card{display:grid;grid-template-columns:100px 1fr}.campaign-art{height:100%;min-height:102px}.campaign-art .scene-still{width:245px}.campaign-card-copy{padding:10px}.campaign-card-copy strong{font-size:1.2rem}}
 </style>
 </head>
 <body><main>
-<header class="top"><div><div class="eyebrow">Cinematic Edition</div><h1>After First Light</h1><div class="sub">You wake up. The world hasn't.</div></div><button class="reset" onclick="restart()">Restart</button></header>
+<header class="top"><div><div class="eyebrow">Cinematic Edition · Survivor Stories</div><h1>After First Light</h1><div class="sub">You wake up. The world hasn't.</div></div><button class="reset" onclick="restart()">Restart</button></header>
 <div id="chapters" class="campaign-strip" aria-label="Campaign chapters"></div><div class="game-layout"><aside class="survival-panel" aria-label="Survival dashboard"><div class="panel-head">Survival status</div><div id="stats" class="stats" aria-label="Survival status"></div>
 <div id="deadline" class="brief"></div>
-<details class="help"><summary>How to survive · quick guide</summary><ul><li>Every decision uses game time. The first relief boat leaves at 8:00 AM; the Chapter 3 convoy departs at 10:00 AM. Other destinations remain.</li><li>One supply is consumed every 35 in-game minutes; without one, you lose a condition point. Spending a supply requires having it.</li><li>Danger rises on risky choices. At 6 danger you lose one condition point and danger drops by 4. At 0 condition, the run ends.</li><li>Trust and companions can help; a confirmed radio frequency gives you earlier access to evacuation information and reduces danger once on the river approach.</li><li>Trust, promises and companions carry across chapters. Read the choice effects, but decide whose safety matters to you. Your choices are recorded in your journal.</li></ul></details><div id="origin" class="origin-note" hidden></div></aside><article id="scene" aria-live="polite"></article></div>
-<div class="footer">Cinematic playtest · Three chapters · Progress saves in this browser when storage is available. No real-time countdown.</div>
+<details class="help"><summary>How to survive · quick guide</summary><ul><li>Every decision uses game time. Day 1’s relief boat leaves at 8:00 AM and the convoy at 10:00 AM. Survive the first day to unlock the Day 2 map and shelter decisions. An overnight rest consumes one ration; without it you lose condition.</li><li>One food or water ration is consumed every 35 game minutes; without one, you lose condition. Some choices specifically require water. Tools, batteries and medicine unlock optional choices.</li><li>Danger rises on risky choices. At 6 danger you lose one condition point and danger drops by 4. At 0 condition, the run ends.</li><li>Trust and companions can help; a confirmed radio frequency gives you earlier access to evacuation information and reduces danger once on the river approach.</li><li>Trust, promises and companions carry across chapters. Maya, Rena and Elias remember your choices individually. At 4 bond, relationships can unlock special options. A traveling companion with zero bond leaves. At the library, you can check in with one person per run. Known costs are shown. Risky choices can have additional time or danger complications. A warning explains the possible type of complication, and the journal records what happened. Reloading does not reroll a saved decision. Your choices are recorded in your journal.</li></ul></details><div id="origin" class="origin-note" hidden></div><details class="world-map-panel"><summary>World map and shelter</summary><div id="world-map"></div></details><div id="inventory" class="inventory-panel"></div><div id="relationships" class="relationship-panel"></div></aside><article id="scene" aria-live="polite"></article></div>
+<div class="footer">Cinematic playtest · Three playable survivors · Two-day world · Progress saves in this browser when storage is available. No real-time countdown.</div>
 </main><script>
 const scenes={
 wake:{time:'06:17 · Apartment',title:'The morning everything changed',body:'Your phone buzzes with an emergency alert: STAY INSIDE. From the window, you see a bus blocking the street and people running from zombies staggering through the street. The power flickers. Someone pounds on your neighbor’s door.\n\nYou have a backpack, two bottles of water and a few minutes before the hall gets crowded.',choices:[
@@ -113,9 +119,9 @@ roof:{time:'07:03 · Rooftops',title:'The gap',body:'A narrow plank leads across
 ['Gather what you can and cross','More supplies; a longer crossing.', 'radio',2,0,0,'','You fill your bottles and cross carefully.'],
 ['Direct the group to the ladder','Help others find the route.', 'radio',0,0,2,'','The group reaches the roof. One shares a volunteer radio frequency.'],
 ['Jump to the next roof','A fast but risky shortcut.', 'radio',0,-1,0,'','You make the jump, but land hard and limp toward the river.']]},
-radio:{time:'07:28 · River approach',title:'A signal and a stranger',body:'A crackling radio repeats: “River station, east bank. Last crossing at eight.” A stranger with a damaged bicycle asks to travel with you. She knows a quiet path, but wants some water.',choices:[
-['Share water and travel together','Lose a supply; gain trust and a companion.', 'bridge',-1,0,2,'ally','You share what you can and she leads you along the quiet path.'],
-['Ask for directions, then continue without her','Keep your supplies.', 'bridge',0,0,0,'','She points toward the bridge. You leave without her.'],
+radio:{time:'07:28 · River approach',title:'A signal and a stranger',body:'A crackling radio repeats: “River station, east bank. Last crossing at eight.” A stranger named Rena, pushing a damaged bicycle, asks to travel with you. She knows a quiet path, but wants some water.',choices:[
+['Share water and travel together','Lose a supply; gain trust and a companion.', 'bridge',-1,0,2,'ally','Rena leads you along a quiet path.'],
+['Ask for directions, then continue without her','Keep your supplies.', 'bridge',0,0,0,'','Rena points toward the bridge. You leave without her.'],
 ['Tune the radio for details','Listen before committing to the crossing.', 'bridge',0,0,0,'signal','The station confirms a boat is taking people across, but space is limited.']]},
 bridge:{time:'07:53 · River',title:'The last crossing',body:'The bridge is blocked. Across the water, lights glow at the relief station. Beside you, a locked maintenance building could make a temporary shelter. The streets behind you grow louder.',choices:[
 ['Ask for a place on the boat','Trust and the way you treated others may matter.', 'boat',0,0,0,'','You step forward as the boat pulls in.'],
@@ -123,7 +129,7 @@ bridge:{time:'07:53 · River',title:'The last crossing',body:'The bridge is bloc
 ['Follow the bank toward the old ferry','A longer route that depends on your condition.', 'ferry',0,0,0,'','You follow the river as the boat leaves the bank.']]}
 };
 // Stage 1 mechanics. All durations are fictional in-game minutes, not real time.
-const START = 6*60+17, DEADLINE = 8*60, CONVOY = 10*60, RATION_INTERVAL=35, MAX_DANGER=6, STORAGE='afterFirstLightCinematic-v1';
+const START = 6*60+17, DEADLINE = 8*60, CONVOY = 10*60, RATION_INTERVAL=35, MAX_DANGER=6, STORAGE='afterFirstLightSurvivorStories-v1';
 const effects={
  wake:[[24,2],[12,1],[6,0]],
  stairs:[[21,2],[9,1],[6,1]],
@@ -200,53 +206,383 @@ Object.assign(effects,{
 // Particular choices in the original story explicitly disclose the volunteer frequency.
 const radioChoices={store:[0,2],tunnel:[0,1],roof:[1],radio:[2]};
 const clamp=(x,min,max)=>Math.max(min,Math.min(max,x));
-const initial=()=>({chapter:1,origins:[],community:false,node:'wake',food:2,health:3,trust:0,companions:[],signal:false,radioUsed:false,route:'',time:START,danger:0,rations:0,last:'',history:[],failure:''});
+// Relationship layer: individual histories are distinct from the overall trust score.
+const people={
+ Maya:{role:'Your neighbor · protective',need:'Protect people who cannot keep up.',help:'At high loyalty, Maya offers a quicker route through the city.',initial:3},
+ Rena:{role:'River traveler · practical',need:'Keep enough supplies and avoid reckless delays.',help:'At high loyalty, Rena can guide you along the road.',initial:3},
+ Elias:{role:'Volunteer organizer · community-minded',need:'Keep families together and honor promises.',help:'At high rapport, Elias can share the library’s resources.',initial:2}
+};
+const personNames=Object.keys(people), blankPerson=()=>({seen:false,status:'unknown',bond:0,memory:[],last:''});
+const initialRelations=()=>Object.fromEntries(personNames.map(n=>[n,blankPerson()]));
+const entryElias=new Set(['station','dock','ferry2','market','crossroads','assembly']);
+function meet(x,name,traveling=false){
+ if(x.relations[name].seen)return;
+ let score=name==='Elias'?clamp(2+(x.trust>=2?1:x.trust<0?-1:0),1,4):people[name].initial;
+ x.relations[name]={seen:true,status:traveling?'traveling':'contact',bond:score,memory:['Met '+name+'.'],last:name==='Maya'?'“We shouldn’t leave anyone behind if we can help.”':name==='Rena'?'“Make a plan we can actually afford.”':'“I’m keeping a list so nobody gets forgotten.”'};
+ if(traveling)x.companions.push(name);
+}
+function cloneRelations(rel){return Object.fromEntries(personNames.map(n=>[n,{...rel[n],memory:[...rel[n].memory]}]));}
+const mayaValues={
+ stairs:[2,1,-2],store:[1,-2,2],tunnel:[1,0,-1],roof:[0,1,-1],radio:[1,0,0],station:[0,0,2],dock:[0,0,2],shelter2:[1,0,0],shelter_low:[0,0,1],ferry2:[0,2,1],boathouse:[0,0,1],market:[1,-2,2],clinic:[0,2,0],crossroads:[0,0,2],assembly:[0,1,-1],convoy:[0,1,0],library2:[2,1,-2],road:[0,0,1]
+};
+const renaValues={
+ bridge:[0,1,-1],station:[1,1,-1],dock:[1,1,-1],shelter2:[-1,1,1],shelter_low:[1,1,0],ferry2:[1,0,0],boathouse:[1,1,0],
+ market:[1,0,-2],clinic:[2,0,1],crossroads:[1,1,-1],assembly:[1,0,-1],convoy:[1,-2,0],library2:[-1,1,1],road:[1,0,2]
+};
+const eliasValues={
+ station:[0,0,2],dock:[0,0,2],ferry2:[0,2,1],market:[1,-2,2],clinic:[0,2,0],crossroads:[1,0,2],assembly:[1,2,-1],convoy:[0,2,1],library2:[2,2,-2],road:[0,0,1]
+};
+function rapportDelta(state,node,i,name){
+ const c=scenes[node].choices[i];
+ if(node==='assembly'&&i>=4&&i<=6)return ({4:'Maya',5:'Rena',6:'Elias'}[i]===name)?2:0;
+ if(node==='street'&&i===3)return name==='Maya'?1:0;
+ if(node==='assembly'&&i===3)return name==='Elias'?1:0;
+ if(node==='road'&&i===3)return name==='Rena'?1:0;
+ let d=(name==='Maya'?mayaValues:name==='Rena'?renaValues:eliasValues)[node]?.[i]||0;
+ if(name==='Rena'&&c[3]<0&&state.food>=4&&d<0)d++;
+ return d;
+}
+function relationHint(name,d){
+ if(name==='Maya')return d>0?'“Thank you for remembering the people around us.”':'“We cannot keep leaving people behind.”';
+ if(name==='Rena')return d>0?'“That gives us a chance to keep moving.”':'“We need a plan that keeps us alive.”';
+ return d>0?'“People will remember you showed up.”':'“This group needs people who keep their word.”';
+}
+function applyRelationships(x,prior,node,i,notes){
+ for(const name of personNames){
+  const r=x.relations[name];if(!r.seen||r.status==='departed'||!prior.relations[name].seen)continue;
+  const raw=rapportDelta(prior,node,i,name),newBond=clamp(r.bond+raw,0,5),delta=newBond-r.bond;
+  if(!delta)continue;
+  r.bond=newBond;r.last=relationHint(name,delta);
+  const label=scenes[node].choices[i][0];
+  r.memory=[...r.memory.slice(-3),label+(delta>0?' · appreciated':' · disagreed')];
+  notes.push(name+' '+(delta>0?'bond +':'bond ')+delta+'. '+r.last);
+  if(r.status==='traveling'&&r.bond===0){
+   r.status='departed';x.companions=x.companions.filter(p=>p!==name);
+   r.last=name==='Maya'?'“I’m going to find the families. I have to do what I think is right.”':'“I’m going to find a group whose plans I can trust.”';
+   r.memory=[...r.memory.slice(-3),'Left the group.'];
+   notes.push(name+' has left your group. '+r.last);
+  }else if(r.status==='traveling'&&r.bond===1)notes.push(name+' is wavering. Another disagreement could make them leave.');
+ }
+}
+function eligibleRelationshipChoice(x,i){
+ const n=x.node,active=(name,min=1)=>x.relations[name]?.status==='traveling'&&x.relations[name].bond>=min;
+ if(n==='street'&&i===3)return active('Maya',4);
+ if(n==='assembly'&&i===3)return x.relations.Elias.seen&&x.relations.Elias.bond>=4;
+ if(n==='road'&&i===3)return active('Rena',4);
+ if(n==='assembly'&&i>=4&&i<=6){
+  if(x.checkinUsed)return false;
+  if(i===4)return active('Maya')&&x.relations.Maya.bond<5;
+  if(i===5)return active('Rena')&&x.relations.Rena.bond<5;
+  if(i===6)return x.relations.Elias.seen&&x.relations.Elias.bond<5;
+ }
+ return true;
+}
+// Choices appear only when the character and loyalty requirement are met.
+scenes.street.choices.push(['Follow Maya’s map','Maya trusts you enough to guide you down a quieter route.','tunnel',0,0,0,'tunnel','Maya consults her map and leads you to a quieter entrance.']);effects.street.push([6,0]);
+scenes.assembly.choices.push(['Ask Elias for help making the library livable','Elias vouches for you and shares the group’s spare supplies.','library2',3,0,1,'community','Elias calls over a volunteer and gives you access to the spare ration shelf.']);effects.assembly.push([17,-2]);
+scenes.assembly.choices.push(['Check in with Maya','Take eight minutes to listen to why she is worried.','assembly',0,0,0,'','You sit with Maya for a few minutes. She describes the people she wants to protect.']);effects.assembly.push([8,-1]);
+scenes.assembly.choices.push(['Share a ration and check in with Rena','Show you are taking her concerns about supplies seriously.','assembly',-1,0,0,'','You share a ration and listen to Rena’s concerns about the journey.']);effects.assembly.push([8,-1]);
+scenes.assembly.choices.push(['Talk with Elias about the missing families','Show him that the missing people matter to you.','assembly',0,0,0,'','You take a few minutes to listen to Elias read from his list.']);effects.assembly.push([8,-1]);
+scenes.road.choices.push(['Take the road Rena recommends','She knows a quieter way forward and helps you conserve strength.','wander',0,1,0,'','Rena guides you to a quieter stretch of road and encourages you to rest before continuing.']);effects.road.push([14,-1]);
+function relationshipEffects(node,i){
+ const tags=[];
+ if(node==='street'&&i===3)tags.push(tag('Maya loyalty payoff','gain'));
+ if(node==='assembly'&&i===3)tags.push(tag('Elias support','gain'));
+ if(node==='road'&&i===3)tags.push(tag('Rena loyalty payoff','gain'));
+ if(node==='assembly'&&i>=4&&i<=6)tags.push(tag('One check-in per run'));
+ for(const name of personNames){
+  const r=s.relations[name];if(!r.seen||r.status==='departed')continue;
+  const raw=rapportDelta(s,node,i,name),delta=clamp(r.bond+raw,0,5)-r.bond;if(!delta)continue;
+  tags.push(tag(name+' bond '+(delta>0?'+':'')+delta,delta>0?'gain':'cost'));
+  if(r.status==='traveling'&&r.bond+delta===0)tags.push(tag(name+' may leave','cost'));
+ }
+ return tags.join('');
+}
+function renderRelationships(){
+ const box=document.getElementById('relationships');if(!box)return;
+ const known=personNames.filter(n=>s.relations[n].seen);
+ if(!known.length){box.innerHTML='<div class="panel-head">Your relationships</div><p class="rel-empty">No survivors met yet. Meet people and learn what matters to them.</p>';return}
+ box.innerHTML='<div class="panel-head">Your relationships</div>'+known.map(name=>{
+  const r=s.relations[name];const level=r.status==='departed'?'Left the group':r.bond>=4?'Loyal':r.bond>=2?'Cautious ally':r.bond===1?'Wavering':'Wary contact';
+  const flags=r.status==='traveling'?'Traveling with you':r.status==='contact'?'Community contact':'Departed';
+  return '<section class="person-card '+(r.bond<=1?'rel-low':'')+'"><div class="person-top"><strong>'+esc(name)+'</strong><span>'+esc(level)+'</span></div><div class="person-role">'+esc(people[name].role)+' · '+esc(flags)+'</div><div class="bond-meter" aria-label="Bond '+r.bond+' of 5">'+Array.from({length:5},(_,j)=>'<i class="'+(j<r.bond?'lit':'')+'"></i>').join('')+'</div><p class="person-need">'+esc(people[name].need)+'</p><div class="person-dialogue">'+esc(r.last)+'</div><details class="person-history"><summary>Memories · '+r.memory.length+'</summary><ul>'+r.memory.map(item=>'<li>'+esc(item)+'</li>').join('')+'</ul><p>'+esc(people[name].help)+'</p></details></section>'
+ }).join('');
+}
+
+// The existing Supplies meter remains total food + water (cap 5). Equipment is separate.
+const initialInventory=()=>({food:0,water:2,medicine:0,batteries:0,flashlight:false,lampOwner:'',map:false});
+const waterCosts=new Set(['stairs:1','tunnel:1','radio:0']);
+const waterGains=new Set(['roof:0','shelter_low:0','boathouse:1','day2depot:0','day2trail:0']);
+function inventoryEligible(x,i){
+ let n=x.node,k=n+':'+i,inv=x.inventory;
+ if(waterCosts.has(k)&&inv.water<1)return false;
+ if(n==='street'&&i===3&&!inv.map)return false;
+ if((n==='tunnel'||n==='library2')&&i===3)return inv.flashlight&&inv.batteries>0;
+ if(n==='assembly'&&i===7)return inv.medicine>0&&x.health<3;
+ return true;
+}
+function isInventorySpecial(node,i){return (node==='tunnel'||node==='library2')&&i===3||node==='assembly'&&i===7;}
+function removeRation(inv,prefer='food'){
+ if(inv[prefer]>0){inv[prefer]--;return prefer}
+ const other=prefer==='food'?'water':'food';if(inv[other]>0){inv[other]--;return other}
+ return '';
+}
+function updateInventory(x,state,n,i,delta,notes){
+ const inv=x.inventory,key=n+':'+i;
+ if(n==='wake'&&i===1){inv.flashlight=true;inv.lampOwner='Maya';inv.map=true;inv.batteries=Math.min(2,inv.batteries+1);notes.push('Maya brings her map and a working flashlight with one charge.');}
+ if(delta>0){
+  let water=waterGains.has(key)?Math.ceil(delta/2):0;
+  inv.water+=water;inv.food+=delta-water;
+ }
+ for(let j=0;j<-delta;j++){const consumed=removeRation(inv,waterCosts.has(key)?'water':'food');if(!consumed)throw Error('Inventory debit mismatch');}
+ if(n==='store'&&i===3){inv.flashlight=true;inv.lampOwner='you';inv.batteries=Math.min(2,inv.batteries+1);inv.medicine=Math.min(2,inv.medicine+1);notes.push('Scavenged one flashlight, one battery and a medical kit (equipment caps apply).');}
+ if(n==='clinic'&&(i===0||i===2)){inv.medicine=Math.min(2,inv.medicine+1);notes.push('Added one medical kit if space is available.');}
+ if(n==='day2depot'&&i===1){inv.medicine=Math.min(2,inv.medicine+1);notes.push('Recovered one medical kit.');}
+ if(n==='day2depot'&&i===2){inv.flashlight=true;inv.lampOwner='you';inv.batteries=Math.min(2,inv.batteries+1);notes.push('Recovered a flashlight and battery.');}
+ if(n==='medic_wake'&&i===1){inv.medicine=Math.min(2,inv.medicine+1);notes.push('Packed one medical kit.');}
+ if(n==='station'&&i===1){inv.medicine=Math.min(2,inv.medicine+1);notes.push('The medic gives you a small kit.');}
+ if((n==='tunnel'||n==='library2')&&i===3){inv.batteries--;notes.push('Spent one flashlight charge.');}
+ if(n==='assembly'&&i===7){inv.medicine--;notes.push('Used one medical kit to restore condition.');}
+}
+function inventoryAfterDeparture(x,state,notes){
+ if(state.relations.Maya.status==='traveling'&&x.relations.Maya.status==='departed'){
+  if(x.inventory.map){x.inventory.map=false;notes.push('Maya takes her map.')}
+  if(x.inventory.lampOwner==='Maya'){x.inventory.flashlight=false;x.inventory.lampOwner='';notes.push('Maya takes her flashlight; any loose batteries stay with you.')}
+ }
+}
+scenes.store.choices.push(['Scavenge the emergency shelf','Look for equipment instead of the bag of food.','radio',0,0,0,'','You find a flashlight, battery and small medical kit on a dusty shelf.']);effects.store.push([16,1]);
+scenes.tunnel.choices.push(['Use the flashlight to find a quicker exit','Spend one charge to look for the marked exit; leave the worker behind.','radio',0,0,-1,'','The light reveals the exit sign just ahead. You reach the daylight faster.']);effects.tunnel.push([4,0]);
+mayaValues.tunnel[3]=-1;
+scenes.library2.choices.push(['Use your flashlight to organize a supply corner','Spend one charge helping the group sort supplies in the dark.','haven',1,0,1,'community','The light helps everyone see what remains on the shelf. A volunteer shares a ration with you.']);effects.library2.push([15,-1]);
+scenes.assembly.choices.push(['Use a medical kit before making the next decision','Spend five minutes restoring one condition point.','assembly',0,1,0,'','You use a medical kit and take a moment to recover.']);effects.assembly.push([5,-1]);
+function inventoryEffects(node,i){
+ const tags=[];const key=node+':'+i,c=scenes[node].choices[i];
+ if(waterCosts.has(key))tags.push(tag('Requires 1 water','cost'));
+ if(node==='wake'&&i===1)tags.push(tag('Map + flashlight + 1 charge','gain'));
+ if(node==='store'&&i===3)tags.push(tag('Flashlight + battery + kit','gain'));
+ if(node==='clinic'&&(i===0||i===2)||node==='station'&&i===1)tags.push(tag('+1 medical kit','gain'));
+ if((node==='tunnel'||node==='library2')&&i===3)tags.push(tag('−1 flashlight charge','cost'));
+ if(node==='assembly'&&i===7)tags.push(tag('−1 medical kit','cost'));
+ if(node==='day2depot'&&i===1||node==='medic_wake'&&i===1)tags.push(tag('+1 medical kit','gain'));
+ if(node==='day2depot'&&i===2)tags.push(tag('Flashlight + battery','gain'));
+ return tags.join('');
+}
+function renderInventory(){
+ const el=document.getElementById('inventory');if(!el)return;const v=s.inventory;
+ const supplies=[['Food',v.food],['Water',v.water],['Med kits',v.medicine],['Batteries',v.batteries],['Flashlight',v.flashlight?'Yes':'No'],['Map',v.map?'Maya’s':'No']];
+ el.innerHTML='<div class="panel-head">Your inventory</div><div class="inventory-grid">'+supplies.map(([name,value])=>'<div class="inventory-slot"><small>'+esc(name)+'</small><strong>'+esc(value)+'</strong></div>').join('')+'</div><p class="inventory-note">Food + water = '+s.food+'/5 supplies. One ration is used every 35 minutes. Equipment opens new choices.</p>';
+}
+
+// Uncertain outcomes are fictional, bounded and signposted before selection.
+const risks={
+ 'store:1':{label:'Crowd risk',warning:'The crowd may slow you down or raise danger.',delay:7,danger:2,delayChance:25,dangerChance:30,clear:'You get out without another incident.',delayNote:'A crowd blocks the exit and costs you extra time.',dangerNote:'The movement in the street gets dangerously close.'},
+ 'store:3':{label:'Search risk',warning:'Searching may take longer or draw attention.',delay:8,danger:1,delayChance:30,dangerChance:20,clear:'You find the shelf without another delay.',delayNote:'You have to search a second shelf; the detour costs time.',dangerNote:'Noise at the shutter raises the danger.'},
+ 'tunnel:2':{label:'Unknown path',warning:'You may lose time or face extra danger in the dark.',delay:9,danger:2,delayChance:30,dangerChance:25,clear:'The exit remains clear.',delayNote:'The path narrows and takes longer than expected.',dangerNote:'Movement on the tracks increases danger.'},
+ 'roof:2':{label:'High exposure',warning:'The shortcut could cost extra time or danger.',delay:6,danger:2,delayChance:25,dangerChance:40,clear:'You reach the next roof without further trouble.',delayNote:'You have to stop and recover your balance.',dangerNote:'The commotion below intensifies.'},
+ 'shelter_low:0':{label:'Search risk',warning:'The search may take longer or draw attention.',delay:8,danger:1,delayChance:30,dangerChance:20,clear:'You locate the ration quickly.',delayNote:'The cupboard is jammed, costing time.',dangerNote:'Sounds outside make the search riskier.'},
+ 'market:1':{label:'Crowd risk',warning:'The crowded table may cause delay or danger.',delay:6,danger:2,delayChance:25,dangerChance:30,clear:'You leave the table without another incident.',delayNote:'A dispute slows you as you try to leave.',dangerNote:'The disturbance increases danger.'},
+ 'crossroads:1':{label:'Queue risk',warning:'The aid table might take longer than expected.',delay:9,danger:1,delayChance:30,dangerChance:15,clear:'The queue is shorter than expected.',delayNote:'The line moves slowly, costing time.',dangerNote:'A disturbance raises danger.'},
+ 'convoy:1':{label:'Delay risk',warning:'Helping families may delay you past departure.',delay:10,danger:0,delayChance:45,dangerChance:0,clear:'The families reach the pickup without another delay.',delayNote:'A family member needs more time. You stay with them.',dangerNote:''},
+ 'road:1':{label:'Search risk',warning:'The detour may cost more time or danger.',delay:10,danger:2,delayChance:25,dangerChance:25,clear:'You find the aid point without another incident.',delayNote:'The aid point is further away than expected.',dangerNote:'The road becomes crowded and raises danger.'}
+};
+function freshSeed(){
+ try{const a=new Uint32Array(1);crypto.getRandomValues(a);return a[0]||1}catch(e){return (Math.floor(Math.random()*4294967295)+1)>>>0||1}
+}
+function nextRandom(x){
+ let v=x.randomState>>>0;v^=v<<13;v^=v>>>17;v^=v<<5;x.randomState=v>>>0||1;x.riskRolls++;return (x.randomState%100);
+}
+function applyRisk(x,node,i){
+ const p=risks[node+':'+i];if(!p)return null;const roll=nextRandom(x);
+ if(roll<p.delayChance)return{type:'delay',delay:p.delay,danger:0,text:p.delayNote+' (+'+p.delay+' min.)'};
+ if(roll<p.delayChance+p.dangerChance)return{type:'danger',delay:0,danger:p.danger,text:p.dangerNote+' (+'+p.danger+' danger.)'};
+ return {type:'clear',delay:0,danger:0,text:p.clear};
+}
+function riskTags(node,i){const p=risks[node+':'+i];return p?tag(p.label+' · possible complication','cost'):''}
+
+// A schematic world graph; the map shows where the player has actually been.
+const mapLocations={
+ apartment:'Apartment',city:'City streets',river:'River crossing',relief:'Relief district',library:'Old library',outskirts:'Outskirts',depot:'Supply depot',lookout:'Ridge waystation',camp:'Dawn crossroads'
+};
+const nodeLocation={wake:'apartment',stairs:'apartment',street:'city',store:'city',tunnel:'city',roof:'city',radio:'river',bridge:'river',boat:'river',shelter:'river',ferry:'river',station:'relief',dock:'river',shelter2:'river',shelter_low:'river',ferry2:'relief',boathouse:'river',market:'relief',clinic:'relief',crossroads:'city',assembly:'library',library2:'library',convoy:'relief',road:'outskirts',evac:'relief',haven:'library',wander:'outskirts',day2camp:'camp',day2library:'library',day2depot:'depot',day2trail:'lookout',day2link:'camp',base_end:'library',aid_end:'relief',road_end:'outskirts'};
+function markVisited(x,node){const loc=nodeLocation[node];if(loc&&!x.visited.includes(loc))x.visited.push(loc)}
+Object.assign(scenes,{
+ day2camp:{time:'06:17 · Dawn crossroads',title:'A new morning',body:'A pale sunrise reveals a different world. The roads that felt impossible yesterday now lead toward three places: the old library, a supply depot, and a ridge waystation. You can decide where to spend the morning. Your companions, supplies and promises are still with you.',choices:[
+ ['Travel to the old library','Work on a shelter and the people who live there.','day2library',0,0,1,'','You head toward the library, where windows glow in the morning light.'],
+ ['Visit the supply depot','Look for food, water and medical equipment.','day2depot',0,0,0,'','You follow the old route toward a small distribution depot.'],
+ ['Head toward the ridge waystation','Explore a new location beyond the city.','day2trail',0,0,0,'','You make for higher ground and a small waystation.']]},
+ day2library:{time:'07:00 · Old library',title:'More than four walls',body:'The people at the library have a modest shelter, but it lacks shared stores and a plan for the next day. You have an opportunity to contribute, rest, or bring something useful to the group.',choices:[
+ ['Contribute one ration and improve the shared shelter','Build one shelter level and earn community trust.','day2link',-1,0,2,'buildbase','You help set aside a place for rest and contribute a ration to the shared shelf.'],
+ ['Help sort donated supplies','Collect a fair ration for the trip and help the group.','day2link',2,0,1,'community','You organize the donations and receive a modest ration.'],
+ ['Rest briefly before returning to the crossroads','Recover one condition point.','day2link',0,1,0,'','You find a quiet place to recover before deciding what comes next.']]},
+ day2depot:{time:'07:00 · Supply depot',title:'What is left',body:'An old distribution depot has several unopened supplies and a few tired volunteers. You cannot take everything. The items you choose may shape whether you can build a home, join the relief station, or travel onward.',choices:[
+ ['Collect food and water','Refill the ration stores.','day2link',3,0,0,'','You take a carefully measured food and water pack.'],
+ ['Collect medical supplies and help the volunteer','Gain a ration, medical kit and trust.','day2link',1,0,1,'','You accept a small kit and help the volunteer list what remains.'],
+ ['Search the equipment shelf','Find a flashlight and one charge; the search is uncertain.','day2link',1,0,0,'','You find a marked equipment shelf and a spare ration.']]},
+ day2trail:{time:'07:00 · Ridge waystation',title:'A view of tomorrow',body:'From the ridge you see a quieter stretch of the region. An old waystation has a place to rest and a notice concerning a volunteer relief route. The city is not the only option anymore.',choices:[
+ ['Collect a ration and confirm the relief message','Prepare a reliable route to the relief station.','day2link',2,0,1,'signal','You confirm the relief message and take two rations from the waystation.'],
+ ['Rest in the waystation','Recover condition and collect one ration.','day2link',1,1,0,'','You take a moment to recover and find a sealed ration.'],
+ ['Help the other travelers before returning','Strengthen community trust and gather supplies.','day2link',1,0,2,'community','You help make a list of people headed toward the relief station.']]},
+ day2link:{time:'08:00 · Dawn crossroads',title:'Choose your future',body:'The morning is yours again. What you collected and who you helped have changed the possibilities. You can invest in a home, join the relief station, or keep traveling. This decision establishes your next chapter beyond the current playtest.',choices:[
+ ['Build a lasting community shelter','Contribute a ration and commit to a shared future.','base_end',-1,0,2,'buildbase','You return to the library and contribute to the shared shelter.'],
+ ['Join the regional relief station','A confirmed signal and trusted connections help.','aid_end',0,0,1,'','You head toward the relief station.'],
+ ['Explore the road beyond the ridge','Your condition and supplies determine your chance.','road_end',0,0,0,'','You head outward toward the quieter region.']]}
+});
+Object.assign(effects,{day2camp:[[18,0],[15,1],[20,0]],day2library:[[19,-1],[15,0],[18,-2]],day2depot:[[13,0],[17,-1],[16,1]],day2trail:[[16,0],[19,-2],[21,0]],day2link:[[18,-1],[16,0],[22,1]]});
+mayaValues.day2camp=[1,0,-1];mayaValues.day2library=[2,1,0];mayaValues.day2depot=[0,1,0];mayaValues.day2trail=[0,0,2];mayaValues.day2link=[2,0,-1];
+renaValues.day2camp=[1,1,0];renaValues.day2library=[-1,1,2];renaValues.day2depot=[2,1,0];renaValues.day2trail=[1,2,0];renaValues.day2link=[1,1,0];
+eliasValues.day2camp=[1,0,0];eliasValues.day2library=[2,1,0];eliasValues.day2trail=[0,0,1];eliasValues.day2link=[2,1,-1];
+risks['day2depot:2']={label:'Search risk',warning:'The equipment shelf may take longer to reach.',delay:8,danger:1,delayChance:30,dangerChance:20,clear:'You reach the equipment shelf without another problem.',delayNote:'The search takes longer.',dangerNote:'A disturbance raises danger.'};
+function nextDay(x){
+ if(x.chapter!==3||!['evac','haven','wander'].includes(x.node))return null;
+ let e=outcome(x);if(e.kind==='failure')return null;
+ let y={...x,companions:[...x.companions],relations:cloneRelations(x.relations),inventory:{...x.inventory},history:[...x.history],visited:[...x.visited],day:2,chapter:4,node:'day2camp',time:START,rations:0,day1Final:e.title};
+ let notes=[];
+ if(y.food>0){y.food--;const item=removeRation(y.inventory,'food');notes.push('Used one '+item+' ration overnight.');if(e.kind==='safe'&&y.health<3){y.health++;notes.push('A safe rest restored one condition.');}}
+ else{y.health=clamp(y.health-1,0,3);notes.push('No overnight ration: lost one condition.');}
+ y.danger=e.kind==='safe'?Math.max(0,y.danger-2):Math.max(0,y.danger-1);
+ if(x.node==='haven'&&e.kind==='safe'){y.baseLevel=Math.max(1,y.baseLevel);y.base='Old library';notes.push('Your existing community shelter carries forward.');}
+ if(y.health===0){y.node='failed';y.failure='condition';}
+ y.last='Yesterday: '+e.title+'. '+notes.join(' ');markVisited(y,'day2camp');
+ y.history.push({label:'Rest until Day 2',time:y.time,day:2,result:notes.join(' ')});
+ return y;
+}
+function advanceDay(){const n=nextDay(s);if(!n)return;s=n;save();render();window.scrollTo({top:0,behavior:'smooth'})}
+function worldOutcome(x){
+ const companions=x.companions.length?' Your companions stay beside you.':'';
+ if(x.node==='base_end'){
+  if(x.baseLevel>=2&&x.community&&x.trust>=3&&x.food>=1)return {kind:'safe',title:'A home worth defending',text:'The library now has shared stores, a place to rest and people who take responsibility for one another. You have established a small but genuine home.'+companions,reason:'Shelter level 2, community commitment, trust and a remaining ration.'};
+  if(x.baseLevel>0&&x.food>=1)return {kind:'uncertain',title:'A foundation for tomorrow',text:'The group has begun building something together, but the shelter still needs resources and trust.'+companions,reason:'You established or improved a shelter, but it is not yet self-sustaining.'};
+  return {kind:'uncertain',title:'The unfinished shelter',text:'The library has room for you, but it needs much more work before it can become a lasting home.'+companions,reason:'You need more supplies and shelter improvements.'};
+ }
+ if(x.node==='aid_end'){
+  if(x.signal&&(x.trust>=2||x.companions.length||x.community))return {kind:'safe',title:'A network of survivors',text:'Your confirmed information and relationships connect you to the regional relief station. The city was only the first leg of a much larger journey.'+companions,reason:'Confirmed radio information plus a trusted connection.'};
+  return {kind:'uncertain',title:'Waiting at the station',text:'You reach the relief district, but you still need a reliable contact before joining its network.'+companions,reason:'A confirmed signal and support network help establish a secure place.'};
+ }
+ if(x.node==='road_end'){
+  if(x.health>=2&&x.food>=2)return {kind:'safe',title:'Beyond the horizon',text:'You have enough strength and supplies to explore the quieter world beyond the ridge. Tomorrow, there will be new places and new people.'+companions,reason:'At least two condition and two rations for the onward journey.'};
+  if(x.health===1&&x.food===0)return {kind:'failure',title:'The last mile',text:'You have no reserves left to continue. Your journey ends on the way out of the region.',reason:'Critical condition and no rations.'};
+  return {kind:'uncertain',title:'One more sunrise',text:'You reach a place to rest beyond the ridge, but you need supplies before you can travel farther.'+companions,reason:'You survived the route, but your condition or supplies were too low.'};
+ }
+ throw Error('Unknown world ending');
+}
+function renderWorldMap(){
+ const el=document.getElementById('world-map');if(!el)return;
+ const current=nodeLocation[s.node]||'';
+ const destinations={library:0,depot:1,lookout:2};const unlocked=s.node==='day2camp';
+ const order=s.day===1?['apartment','city','river','relief','library','outskirts']:['city','river','relief','library','outskirts','camp','depot','lookout'];
+ el.innerHTML='<div class="panel-head">World map · Day '+s.day+'</div><div class="world-grid">'+order.map(k=>{
+  const active=k===current,visited=s.visited.includes(k),open=unlocked&&Object.hasOwn(destinations,k),cls=(active?' current':visited?' visited':'')+(open?' destination':'');
+  const status=active?'Current':open?'Travel here':visited?'Visited':'Not visited';
+  const html='<strong>'+esc(mapLocations[k])+'</strong><small>'+status+'</small>';
+  return open?'<button class="map-node'+cls+'" onclick="choose('+destinations[k]+')">'+html+'</button>':'<div class="map-node'+cls+'">'+html+'</div>';
+ }).join('')+'</div><p class="map-caption">Schematic route · '+(s.baseLevel?'Shelter '+esc(s.base)+' · Level '+s.baseLevel:'No established shelter')+'</p>';
+}
+
+const artMap={wake:'apartment',stairs:'apartment',street:'street',store:'street',tunnel:'street',roof:'street',radio:'river',bridge:'river',boat:'river',shelter:'river',ferry:'river',station:'clinic',dock:'river',shelter2:'river',shelter_low:'river',ferry2:'river',boathouse:'river',market:'clinic',clinic:'clinic',crossroads:'street',assembly:'library',convoy:'road',library2:'library',road:'road',evac:'road',haven:'library',wander:'road',day2camp:'road',day2library:'library',day2depot:'clinic',day2trail:'road',day2link:'road',base_end:'library',aid_end:'clinic',road_end:'road'};
+// Three fictional survivor campaigns. Distinct opening scenes and equipment, shared evolving world.
+const campaigns={
+ neighbor:{title:'The Neighbor',subtitle:'An ordinary morning, a terrible choice.',name:'You',node:'wake',location:'apartment',art:'apartment',gear:'2 water · Maya can join',time:START},
+ medic:{title:'The Medic',subtitle:'Lena’s first instinct is to help.',name:'Lena',node:'medic_wake',location:'relief',art:'clinic',gear:'1 food · 1 water · 1 med kit',time:START+7},
+ courier:{title:'The Courier',subtitle:'Devin knows the city, but not this world.',name:'Devin',node:'courier_wake',location:'city',art:'street',gear:'1 food · 1 water · flashlight + charge',time:START+5}
+};
+Object.assign(scenes,{
+ medic_wake:{time:'06:24 · First aid room',title:'Lena: the last patient',body:'You are Lena, a volunteer medic. The temporary clinic is nearly empty when an emergency alert arrives. The waiting room holds one frightened patient, a medical bag, and a radio that still works. You have been helping people all night, but now the streets outside are changing.',choices:[
+ ['Help the patient reach the waiting volunteer','Spend time helping someone and earn their trust.','street',0,0,2,'community','A volunteer named Elias thanks you as he escorts the patient to a safer area.'],
+ ['Pack treatment supplies before leaving','Gather one more medical kit and a ration.','street',1,0,0,'','You collect the clinic’s spare supplies and step outside.'],
+ ['Confirm the emergency radio message','Carry reliable information into the city.','street',0,0,1,'signal','The radio confirms a route toward the river and the library.']]},
+ courier_wake:{time:'06:22 · Delivery route',title:'Devin: the last delivery',body:'You are Devin, a bicycle courier. A bus has stopped across the intersection. In your bag are a small food pack, water and a working flashlight. The emergency broadcast asks deliveries to stop, but a volunteer across the street waves for help. You must choose what matters now.',choices:[
+ ['Help deliver a food pack to the volunteer','Give up a ration and gain trust.','street',-1,0,2,'community','Elias accepts your food pack and asks you to look for the library group.'],
+ ['Look for extra supplies before heading out','Collect extra food but take a little more time.','street',2,0,0,'','You pick up two small food packs at an abandoned delivery table.'],
+ ['Take the known route toward the river','Move quickly and skip searching the city.','radio',0,0,0,'river','You follow a familiar route to the river approach.']]}
+});
+Object.assign(effects,{medic_wake:[[19,0],[15,1],[10,0]],courier_wake:[[14,0],[18,1],[11,0]]});
+nodeLocation.medic_wake='relief';nodeLocation.courier_wake='city';
+artMap.medic_wake='clinic';artMap.courier_wake='street';
+const GALLERY='afterFirstLightEndingGallery-v1';
+function galleryRead(){
+ try{const g=JSON.parse(localStorage.getItem(GALLERY));if(g&&Number.isInteger(g.runs)&&Array.isArray(g.entries)&&g.entries.every(x=>typeof x.key==='string'&&typeof x.title==='string'&&Object.hasOwn(campaigns,x.campaign)&&typeof x.kind==='string'))return g}catch(e){}
+ return {runs:0,entries:[],runIds:[]}
+}
+function recordEnding(x,e){
+ if(!x.campaign||!x.runId)return;
+ let gallery=galleryRead();if(!Array.isArray(gallery.runIds))gallery.runIds=[];
+ if(gallery.runIds.includes(x.runId))return;
+ gallery.runs++;gallery.runIds=[...gallery.runIds.slice(-199),x.runId];
+ const key=x.campaign+'|'+e.title;if(!gallery.entries.some(a=>a.key===key))gallery.entries.push({key,campaign:x.campaign,title:e.title,kind:e.kind});
+ try{localStorage.setItem(GALLERY,JSON.stringify(gallery))}catch(e){}
+}
+function galleryHtml(){
+ const g=galleryRead();return '<div class="ending-gallery"><div class="panel-head">Ending gallery · '+g.entries.length+' discovered</div><p>Replay a different survivor or make different choices to collect distinct outcomes. Progress is stored only in this browser.</p>'+(g.entries.length?'<div class="gallery-grid">'+g.entries.map(e=>'<div class="gallery-card"><small>'+esc(campaigns[e.campaign].title)+' · '+esc(e.kind)+'</small><strong>'+esc(e.title)+'</strong></div>').join('')+'</div>':'<div class="gallery-empty">No endings discovered yet. Your first completed campaign unlocks one.</div>')+'</div>';
+}
+function chooseCampaign(id){
+ if(s.node!=='campaign_select'||!Object.hasOwn(campaigns,id))return;
+ s=initial(freshSeed(),id);save();render();window.scrollTo({top:0,behavior:'smooth'});
+}
+function showCampaignSelection(){
+ const el=document.getElementById('scene');
+ el.innerHTML=hero('Choose your survivor','How will your story begin?','apartment')+'<div class="story-content campaign-select"><p class="story">Same world. Different lives. Each survivor begins with distinct equipment and decisions, then explores the unfolding city, relationships and a second day.</p><div class="campaign-grid">'+Object.entries(campaigns).map(([id,c])=>'<button class="campaign-card" onclick="chooseCampaign(\''+id+'\')"><div class="campaign-art"><div class="scene-still '+c.art+'"></div></div><div class="campaign-card-copy"><strong>'+esc(c.title)+'</strong><span>'+esc(c.subtitle)+'</span><small>'+esc(c.gear)+'</small></div></button>').join('')+'</div><p class="story" style="margin-top:1.2rem"><a style="color:inherit;text-decoration:underline" href="After%20First%20Light%20-%20Classic.html">Play Classic / resume previous campaign</a></p>'+galleryHtml()+'</div>';
+}
+
+const baseInitial=(seed=freshSeed())=>({day:1,visited:['apartment'],baseLevel:0,base:'',day1Final:'',randomState:seed>>>0||1,riskRolls:0,inventory:initialInventory(),relations:initialRelations(),checkinUsed:false,chapter:1,origins:[],community:false,node:'wake',food:2,health:3,trust:0,companions:[],signal:false,radioUsed:false,route:'',time:START,danger:0,rations:0,last:'',history:[],failure:''});
+function initial(seed=freshSeed(),campaign=null){
+ const x=baseInitial(seed);x.campaign=campaign;x.runId=campaign?campaign+'-'+String(seed>>>0||1):'';if(!campaign){x.node='campaign_select';x.visited=[];return x}
+ const c=campaigns[campaign];if(!c)throw Error('Unknown campaign');x.node=c.node;x.time=c.time;x.visited=[c.location];
+ if(campaign==='medic'){x.inventory.food=1;x.inventory.water=1;x.inventory.medicine=1;}
+ if(campaign==='courier'){x.inventory.food=1;x.inventory.water=1;x.inventory.flashlight=true;x.inventory.lampOwner='you';x.inventory.batteries=1;}
+ return x
+}
 const clock=t=>String(Math.floor(t/60)%12||12).padStart(2,'0')+':'+String(t%60).padStart(2,'0')+(t<720?' AM':' PM');
 const esc=x=>String(x).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 function valid(s){
- return s&&[1,2,3].includes(s.chapter)&&Array.isArray(s.origins)&&s.origins.length<=1&&typeof s.community==='boolean'&&(Object.hasOwn(scenes,s.node)||['boat','shelter','ferry','failed','evac','haven','wander'].includes(s.node))
+ return s&&(s.campaign===null||Object.hasOwn(campaigns,s.campaign))&&typeof s.runId==='string'&&[1,2].includes(s.day)&&Array.isArray(s.visited)&&s.visited.every(v=>Object.hasOwn(mapLocations,v))&&Number.isInteger(s.baseLevel)&&s.baseLevel>=0&&s.baseLevel<=3&&typeof s.base==='string'&&typeof s.day1Final==='string'&&Number.isInteger(s.randomState)&&s.randomState>0&&s.randomState<=4294967295&&Number.isInteger(s.riskRolls)&&s.riskRolls>=0&&s.riskRolls<=20&&s.inventory&&['food','water','medicine','batteries'].every(k=>Number.isInteger(s.inventory[k])&&s.inventory[k]>=0&&s.inventory[k]<=(k==='medicine'||k==='batteries'?2:5))&&s.inventory.food+s.inventory.water===s.food&&typeof s.inventory.flashlight==='boolean'&&typeof s.inventory.map==='boolean'&&['','Maya','you'].includes(s.inventory.lampOwner)&&s.relations&&typeof s.checkinUsed==='boolean'&&personNames.every(n=>{const r=s.relations[n];return r&&typeof r.seen==='boolean'&&['unknown','traveling','contact','departed'].includes(r.status)&&Number.isInteger(r.bond)&&r.bond>=0&&r.bond<=5&&Array.isArray(r.memory)&&r.memory.length<=4&&r.memory.every(m=>typeof m==='string')&&typeof r.last==='string'})&&[1,2,3,4].includes(s.chapter)&&Array.isArray(s.origins)&&s.origins.length<=1&&typeof s.community==='boolean'&&(Object.hasOwn(scenes,s.node)||['campaign_select','boat','shelter','ferry','failed','evac','haven','wander','base_end','aid_end','road_end'].includes(s.node))
  &&Number.isInteger(s.food)&&s.food>=0&&s.food<=5&&Number.isInteger(s.health)&&s.health>=0&&s.health<=3
  &&Number.isInteger(s.time)&&s.time>=START&&s.time<1000&&Number.isInteger(s.danger)&&s.danger>=0&&s.danger<MAX_DANGER
  &&Number.isInteger(s.trust)&&Number.isInteger(s.rations)&&s.rations>=0&&s.rations<=20
- &&Array.isArray(s.companions)&&s.companions.every(a=>['Maya','River traveler'].includes(a))
+ &&Array.isArray(s.companions)&&s.companions.every(a=>['Maya','Rena'].includes(a)&&s.relations[a].status==='traveling')&&personNames.every(n=>(s.relations[n].status==='traveling')===s.companions.includes(n))
  &&typeof s.signal==='boolean'&&typeof s.radioUsed==='boolean'&&typeof s.last==='string'
  &&Array.isArray(s.history)&&s.history.length<=20&&s.history.every(h=>typeof h.label==='string'&&Number.isInteger(h.time)&&typeof h.result==='string');
 }
-function available(state,i){const c=scenes[state.node]?.choices[i];return Boolean(c&&state.food+c[3]>=0)}
+function available(state,i){const c=scenes[state.node]?.choices[i];return Boolean(c&&eligibleRelationshipChoice(state,i)&&inventoryEligible(state,i)&&state.food+c[3]>=0)}
 function transition(state,i){
  if(!available(state,i))return null;
  let n=state.node,c=scenes[n].choices[i], [duration,dangerDelta]=effects[n][i];
- let x={...state,companions:[...state.companions],history:[...state.history]};
+ let x={...state,companions:[...state.companions],history:[...state.history],relations:cloneRelations(state.relations),inventory:{...state.inventory},visited:[...state.visited]};
  let notes=[];
+ if((n==='medic_wake'||n==='courier_wake')&&i===0)meet(x,'Elias');
+ const complication=applyRisk(x,n,i);if(complication){duration+=complication.delay;dangerDelta+=complication.danger;notes.push('Uncertain outcome: '+complication.text);}
  if(n==='radio'&&x.signal&&!x.radioUsed){dangerDelta-=2;x.radioUsed=true;notes.push('Confirmed frequency: danger reduced by 2.')}
  // The companion's quiet path is reflected in the river travel choice above.
- if(n==='wake'&&i===1)x.companions.push('Maya');
- if(n==='radio'&&i===0)x.companions.push('River traveler');
+ if(n==='wake'&&i===1)meet(x,'Maya',true);
+ if(n==='radio'&&i===0)meet(x,'Rena',true);
  if(radioChoices[n]?.includes(i)||c[6]==='signal')x.signal=true;
- if(c[6]==='community')x.community=true;
+ if(c[6]==='community'||c[6]==='buildbase')x.community=true;
+ if(c[6]==='buildbase'){x.baseLevel=Math.min(3,x.baseLevel+1);x.base='Old library';notes.push('Community shelter improved to level '+x.baseLevel+'.');}
  if(n==='library2'&&i===2)x.community=false;
- if(['store','tunnel','roof'].includes(c[6]))x.route=c[6];
- x.food=clamp(x.food+c[3],0,5);x.health=clamp(x.health+c[4],0,3);x.trust+=c[5];
+ if(['store','tunnel','roof','river'].includes(c[6]))x.route=c[6];
+ x.food=clamp(x.food+c[3],0,5);updateInventory(x,state,n,i,x.food-state.food,notes);x.health=clamp(x.health+c[4],0,3);x.trust+=c[5];
  x.time+=duration;
  x.danger=Math.max(0,x.danger+dangerDelta);
  while(x.danger>=MAX_DANGER){x.danger-=4;x.health=clamp(x.health-1,0,3);notes.push('Danger caught up with you: condition −1.');}
  let due=Math.floor((x.time-START)/RATION_INTERVAL);
  for(;x.rations<due;x.rations++){
-  if(x.food>0){x.food--;notes.push('Used one supply to keep going.');}
+  if(x.food>0){x.food--;const ration=removeRation(x.inventory,x.rations%2?'food':'water');notes.push('Used one '+ration+' ration to keep going.');}
   else {x.health=clamp(x.health-1,0,3);notes.push('No supplies left: condition −1.');}
  }
- x.node=c[2];if(x.node==='assembly')x.chapter=3;x.failure='';
+ if(n==='assembly'&&i>=4&&i<=6)x.checkinUsed=true;
+ applyRelationships(x,state,n,i,notes);inventoryAfterDeparture(x,state,notes);
+ x.node=c[2];markVisited(x,x.node);if(entryElias.has(x.node))meet(x,'Elias');if(x.node==='assembly')x.chapter=3;x.failure='';
  if(x.health===0){x.node='failed';x.failure='condition';}
  x.last=c[7]+(notes.length?' '+notes.join(' '):'');
  if(n==='bridge'&&i===0&&x.time>DEADLINE&&state.time>DEADLINE)x.last="You reach the abandoned dock. The last relief boat is gone. "+notes.join(' ');
  else if(n==='bridge'&&i===0&&x.time>DEADLINE)x.last="You reach the dock too late. The last relief boat pulls away. "+notes.join(' ');
- x.history.push({label:c[0],time:x.time,result:notes.join(' ')||c[7]});
+ x.history.push({label:c[0],time:x.time,day:x.day,result:notes.join(' ')||c[7]});
  return x;
 }
 function outcome(x){
  let allies=x.companions.length>0;
  if(x.node==='failed')return {kind:'failure',title:'The city closes in',text:'Exhausted and injured, you can no longer keep moving. Your story ends here.',reason:'Condition reached zero. Review the choices that consumed supplies or raised danger.'};
  if(['evac','haven','wander'].includes(x.node))return finalOutcome(x);
+ if(['base_end','aid_end','road_end'].includes(x.node))return worldOutcome(x);
  if(x.node==='boat'){
   if(x.time>DEADLINE)return {kind:'uncertain',title:'The boat pulls away',text:'The last relief boat is already across the river. You find cover near the empty dock. '+(allies?'Your companions stay beside you. ':'You are alone. ')+'The morning is over, but the city is not finished with you.',reason:'The last boat left at 8:00 AM. You arrived at '+clock(x.time)+'.'};
   if(x.trust>=1||allies||x.signal)return {kind:'safe',title:'A place for you',text:(x.trust>=1?'A volunteer recognizes your kindness and makes room. ':x.signal?'You give the volunteers the confirmed station message; they direct you to a space. ':'Your companion speaks up, and the volunteers make room. ')+(allies?'Your companions board with you. ':'You take a seat beside the others. ')+'At the station, a warm light and a roll call greet you.',reason:'You made the crossing on time, with trust, a companion or useful information.'};
@@ -266,64 +602,69 @@ function outcome(x){
 let s=initial(),saveAvailable=true;
 try{let saved=JSON.parse(localStorage.getItem(STORAGE));if(valid(saved))s=saved}catch(e){}
 function save(){try{localStorage.setItem(STORAGE,JSON.stringify(s));saveAvailable=true}catch(e){saveAvailable=false}}
-function restart(){if(confirm('Restart this campaign? Your current cinematic run will be erased. Earlier playtests are unaffected.')){s=initial();save();render();window.scrollTo(0,0)}}
+function restart(){if(confirm('Restart this campaign? Your current Survivor Stories run will be erased. The live campaign and earlier playtests are unaffected.')){s=initial();save();render();window.scrollTo(0,0)}}
 function choose(i){let next=transition(s,i);if(!next)return;s=next;save();render();window.scrollTo({top:0,behavior:'smooth'})}
 function stat(label,value,detail,cls='',ratio=null){return '<div class="stat '+cls+'"><small>'+esc(label)+'</small><b>'+esc(value)+'</b><small>'+esc(detail)+'</small>'+(ratio===null?'':'<div class="meter" aria-hidden="true"><i style="width:'+clamp(ratio*100,0,100)+'%"></i></div>')+'</div>'}
 function tag(text,kind=''){return '<span class="tag '+kind+'">'+esc(text)+'</span>'}
 function choiceEffects(node,i,c){
- const [duration,danger]=effects[node][i],out=[tag('+'+duration+' min','cost')];
+ const [duration,danger]=effects[node][i],p=risks[node+':'+i],out=[tag('+'+duration+' min'+(p?' minimum':''),'cost')];
  if(c[3])out.push(tag((c[3]>0?'+':'')+c[3]+' supply'+(Math.abs(c[3])===1?'':' units'),c[3]>0?'gain':'cost'));
  if(c[4])out.push(tag((c[4]>0?'+':'')+c[4]+' condition',c[4]>0?'gain':'cost'));
  if(c[5])out.push(tag((c[5]>0?'+':'')+c[5]+' trust',c[5]>0?'gain':'cost'));
  if(danger)out.push(tag((danger>0?'+':'')+danger+' danger',danger>0?'cost':'gain'));
  if(c[6]==='ally')out.push(tag('Companion','gain'));
- if(c[6]==='community')out.push(tag('Community commitment','gain'));
+ if(c[6]==='community'||c[6]==='buildbase')out.push(tag('Community commitment','gain'));
+ if(c[6]==='buildbase')out.push(tag('+1 shelter level','gain'));
  if(node==='library2'&&i===2&&s.community)out.push(tag('Withdraw commitment','cost'));
  if(radioChoices[node]?.includes(i)||c[6]==='signal')out.push(tag('Confirm signal','gain'));
  if(node==='radio'&&s.signal&&!s.radioUsed)out.push(tag('Signal: −2 danger','gain'));
  if(Math.floor((s.time+duration-START)/RATION_INTERVAL)>s.rations)out.push(tag('Ration due','cost'));
- return out.join('');
+ return out.join('')+relationshipEffects(node,i)+inventoryEffects(node,i)+riskTags(node,i);
 }
-function journal(){return '<details><summary>Decision journal ('+s.history.length+')</summary><ol class="journal">'+s.history.map(h=>'<li><strong>'+esc(h.label)+'</strong><small>'+clock(h.time)+' · '+esc(h.result)+'</small></li>').join('')+'</ol></details>'}
+function journal(){return '<details><summary>Decision journal ('+s.history.length+')</summary><ol class="journal">'+s.history.map(h=>'<li><strong>'+esc(h.label)+'</strong><small>Day '+(h.day||1)+' · '+clock(h.time)+' · '+esc(h.result)+'</small></li>').join('')+'</ol></details>'}
 
-const artMap={wake:'apartment',stairs:'apartment',street:'street',store:'street',tunnel:'street',roof:'street',radio:'river',bridge:'river',boat:'river',shelter:'river',ferry:'river',station:'clinic',dock:'river',shelter2:'river',shelter_low:'river',ferry2:'river',boathouse:'river',market:'clinic',clinic:'clinic',crossroads:'street',assembly:'library',convoy:'road',library2:'library',road:'road',evac:'road',haven:'library',wander:'road'};
+
 function artFor(node,chapter,route){return artMap[node]||(chapter===1?(route?'street':'apartment'):chapter===2?'clinic':'library')}
 function hero(kicker,title,art,badge=''){return '<div class="scene-hero"><div aria-hidden="true" class="scene-still '+art+'"></div><div class="hero-copy">'+badge+'<div class="scene-mark">'+esc(kicker)+'</div><h2>'+esc(title)+'</h2></div></div>'}
-function chapterStrip(){const chapters=['First Light','The People You Keep','The Cost of Tomorrow'];document.getElementById('chapters').innerHTML=chapters.map((t,i)=>'<div class="chapter-slot '+(s.chapter===i+1?'current':s.chapter>i+1?'done':'')+'" '+(s.chapter===i+1?'aria-current="step"':'')+'><span class="number">0'+(i+1)+'</span><div><strong>'+esc(t)+'</strong><small>'+(s.chapter===i+1?'Now playing':s.chapter>i+1?'Completed':'Ahead')+'</small></div></div>').join('');const origin=document.getElementById('origin');origin.hidden=!s.origins.length;origin.innerHTML=s.origins.length?'<strong>First morning:</strong> '+esc(s.origins[0]):''}
+function chapterStrip(){const chapters=['First Light','The People You Keep','The Cost of Tomorrow','New Ground'];document.getElementById('chapters').innerHTML=chapters.map((t,i)=>'<div class="chapter-slot '+(s.chapter===i+1?'current':s.chapter>i+1?'done':'')+'" '+(s.chapter===i+1?'aria-current="step"':'')+'><span class="number">0'+(i+1)+'</span><div><strong>'+esc(t)+'</strong><small>'+(s.chapter===i+1?'Now playing':s.chapter>i+1?'Completed':'Ahead')+'</small></div></div>').join('');const origin=document.getElementById('origin');origin.hidden=!s.origins.length;origin.innerHTML=s.origins.length?'<strong>First morning:</strong> '+esc(s.origins[0]):''}
 
 function render(){
- chapterStrip();
- const deadline=s.chapter===1?DEADLINE:CONVOY, mins=deadline-s.time,minsLabel=mins>=0?mins+' min to '+(s.chapter===1?'last boat':'planned convoy'):(s.chapter===1?'Boat':'Convoy')+' departed '+(-mins)+' min ago';
+ if(s.node==='campaign_select'){chapterStrip();showCampaignSelection();return}
+ chapterStrip();renderWorldMap();renderInventory();renderRelationships();
+ const deadline=s.chapter===1?DEADLINE:CONVOY, mins=deadline-s.time,minsLabel=s.day===2?'Explore your next destination':mins>=0?mins+' min to '+(s.chapter===1?'last boat':'planned convoy'):(s.chapter===1?'Boat':'Convoy')+' departed '+(-mins)+' min ago';
  document.getElementById('stats').innerHTML=
- stat('Game clock',clock(s.time),s.chapter===1?'Last boat 08:00':'Convoy 10:00',mins<=15?'danger':mins<=35?'warning':'')+
+ stat('Game clock',clock(s.time),s.day===2?'Day 2':s.chapter===1?'Last boat 08:00':'Convoy 10:00',s.day===2?'':mins<=15?'danger':mins<=35?'warning':'')+
  stat('Supplies',s.food+' / 5','Ration every 35 min',s.food===0?'danger':s.food===1?'warning':'',s.food/5)+
  stat('Condition',s.health+' / 3',s.health===0?'Run ended':s.health===1?'Critical':'Can still move',s.health<=1?'danger':'',s.health/3)+
  stat('Danger',s.danger+' / 6','At 6: lose condition',s.danger>=4?'danger':s.danger>=2?'warning':'',s.danger/6)+
  stat('Trust',s.trust>0?'+'+s.trust:s.trust,s.trust>0?'Others remember':s.trust<0?'Others distrust you':'Unproven',s.trust<0?'warning':'')+
  stat('Companions',s.companions.length,s.companions.length?s.companions.join(', '):'Traveling alone');
- document.getElementById('deadline').innerHTML='<strong>'+esc(chapterTitle(s.chapter))+' · '+esc(minsLabel)+'</strong><p>Radio: '+(s.signal?'Confirmed station frequency':'Unconfirmed broadcast')+' · '+(s.community?'Community commitment':'No community commitment')+' · '+(saveAvailable?'Progress saves locally.':'Storage unavailable; progress will not survive a reload.')+'</p>';
+ document.getElementById('deadline').innerHTML='<strong>'+esc(campaigns[s.campaign]?.title||'Choose a survivor')+' · '+esc(chapterTitle(s.chapter))+' · '+esc(minsLabel)+'</strong><p>Radio: '+(s.signal?'Confirmed station frequency':'Unconfirmed broadcast')+' · '+(s.community?'Community commitment':'No community commitment')+' · '+(saveAvailable?'Progress saves locally.':'Storage unavailable; progress will not survive a reload.')+'</p>';
  const el=document.getElementById('scene');
  if(!scenes[s.node]){
-  const e=outcome(s);const canContinue=s.chapter===1&&e.kind!=='failure';
+  const e=outcome(s);const canContinue=s.chapter===1&&e.kind!=='failure';const canAdvance=s.chapter===3&&e.kind!=='failure';
+  if(!canContinue&&!canAdvance)recordEnding(s,e);
   const badge='<div class="outcome '+e.kind+'">'+({safe:'SURVIVED · SAFE FOR NOW',uncertain:'SURVIVED · UNCERTAIN',failure:'RUN ENDED'}[e.kind])+'</div>';
-  el.innerHTML=hero(chapterTitle(s.chapter)+' · '+clock(s.time),e.title,artFor(s.node,s.chapter,s.route),badge)+'<div class="story-content"><p class="story">'+esc(e.text)+'</p><div class="notice"><strong>Why this happened</strong><br>'+esc(e.reason)+'</div><div class="result-grid"><div>Route<b>'+esc(s.route||'Apartment')+'</b></div><div>Decisions<b>'+s.history.length+'</b></div></div><div class="choices">'+(canContinue?'<button onclick="advanceChapter()"><strong>Continue to Chapter 2</strong><span>Your choices, companions, condition and supplies carry forward.</span></button>':'<button onclick="restart()">Start a new campaign</button>')+'</div>'+journal()+'</div>';return;
+  el.innerHTML=hero(chapterTitle(s.chapter)+' · '+clock(s.time),e.title,artFor(s.node,s.chapter,s.route),badge)+'<div class="story-content"><p class="story">'+esc(e.text)+'</p><div class="notice"><strong>Why this happened</strong><br>'+esc(e.reason)+'</div><div class="result-grid"><div>Route<b>'+esc(s.route||'Apartment')+'</b></div><div>Decisions<b>'+s.history.length+'</b></div></div><div class="choices">'+(canContinue?'<button onclick="advanceChapter()"><strong>Continue to Chapter 2</strong><span>Your choices, companions, condition and supplies carry forward.</span></button>':canAdvance?'<button onclick="advanceDay()"><strong>Continue to Day 2</strong><span>Rest overnight: use one ration; without it, lose one condition. Discover new locations and build a shelter.</span></button>':'<button onclick="restart()">Start a new campaign</button>')+'</div>'+journal()+(!canContinue&&!canAdvance?galleryHtml():'')+'</div>';return;
  }
  const n=scenes[s.node];
  let body=n.body;
+ if(s.node==='day2camp')body=(s.day1Final?'Yesterday: '+s.day1Final+'. ':'')+body+(s.baseLevel?' Your existing shelter at the library is waiting.':'');
  if(s.node==='station'&&s.companions.includes('Maya'))body+=' Maya recognizes the street on Elias’s map and asks him to mark it.';
  if(s.node==='convoy'&&s.time>=CONVOY)body='The planned convoy departure has passed. You arrive at the pickup point to find people trying to confirm whether anyone is still waiting. You have to decide what to do next.';
  if(s.node==='bridge')body+=' '+(s.time>DEADLINE?'The last boat is already gone. Shelter and the old ferry are your remaining options.':'The volunteers are still loading, but every minute counts.');
  el.innerHTML=hero(chapterTitle(s.chapter)+' · '+clock(s.time)+' · '+n.time.split(' · ')[1],n.title,artFor(s.node,s.chapter,s.route))+'<div class="story-content"><p class="story">'+esc(body)+'</p>'+(s.last?'<div class="notice">'+esc(s.last)+'</div>':'')+'<div class="decision-label">Your next decision</div><div class="choices">'+n.choices.map((c,i)=>{
+ if(!eligibleRelationshipChoice(s,i)||(isInventorySpecial(s.node,i)&&!inventoryEligible(s,i)))return '';
  const ok=available(s,i),late=(s.node==='bridge'&&i===0&&s.time+effects.bridge[0][0]>DEADLINE)||(s.node==='convoy'&&s.time+effects.convoy[i][0]>CONVOY);
- return '<button class="choice" data-letter="'+String.fromCharCode(65+i)+'" onclick="choose('+i+')" '+(ok?'':'disabled')+'><strong>'+esc(c[0])+'</strong><span>'+esc(!ok?'Not enough supplies for this choice.':late?'This choice misses the planned departure.':c[1])+'</span><div class="effects">'+choiceEffects(s.node,i,c)+(late?tag('Misses planned departure','cost'):'')+'</div></button>';
+ return '<button class="choice" data-letter="'+String.fromCharCode(65+i)+'" onclick="choose('+i+')" '+(ok?'':'disabled')+'><strong>'+esc(c[0])+'</strong><span>'+esc(!ok?(waterCosts.has(s.node+':'+i)&&s.inventory.water<1?'You need a water ration for this choice.':'Not enough supplies for this choice.'):late?'This choice misses the planned departure.':risks[s.node+':'+i]?c[1]+' '+risks[s.node+':'+i].warning:c[1])+'</span><div class="effects">'+choiceEffects(s.node,i,c)+(late?tag('Misses planned departure','cost'):'')+(s.node==='convoy'&&!late&&risks[s.node+':'+i]&&s.time+effects.convoy[i][0]+risks[s.node+':'+i].delay>CONVOY?tag('May miss departure','cost'):'')+'</div></button>';
  }).join('')+'</div>'+journal()+'</div>';
 }
-const chapterTitle=n=>({1:'Chapter 1 · First Light',2:'Chapter 2 · The People You Keep',3:'Chapter 3 · The Cost of Tomorrow'}[n]);
+const chapterTitle=n=>({1:'Chapter 1 · First Light',2:'Chapter 2 · The People You Keep',3:'Chapter 3 · The Cost of Tomorrow',4:'Chapter 4 · New Ground'}[n]);
 function nextChapter(x){
  if(x.chapter!==1||!['boat','shelter','ferry'].includes(x.node))return null;
  const e=outcome(x);if(e.kind==='failure')return null;
  const entry=x.node==='boat'?(e.kind==='safe'?'station':'dock'):x.node==='shelter'?(e.kind==='safe'?'shelter2':'shelter_low'):(e.kind==='safe'?'ferry2':'boathouse');
- return {...x,chapter:2,node:entry,origins:[e.title],last:'Chapter 1: '+e.title+'. What you have left is what you carry forward.'};
+ const next={...x,visited:[...x.visited],inventory:{...x.inventory},relations:cloneRelations(x.relations),companions:[...x.companions],chapter:2,node:entry,origins:[e.title],last:'Chapter 1: '+e.title+'. What you have left is what you carry forward.'};if(entryElias.has(entry))meet(next,'Elias');markVisited(next,entry);return next;
 }
 function advanceChapter(){const next=nextChapter(s);if(!next)return;s=next;save();render();window.scrollTo({top:0,behavior:'smooth'})}
 function finalOutcome(x){
